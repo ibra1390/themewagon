@@ -1,13 +1,13 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
 import MainLayout from "./layouts/MainLayout";
-import Home from "./pages/home";
-import Services from "./pages/services";
-import Details from "./pages/details";
-import Features from "./pages/features";
-import Projects from "./pages/projects";
-import Team from "./pages/team";
-import Contact from "./pages/contact";
+import Home from "./pages/Home";
+import Services from "./pages/Services";
+import Details from "./pages/Details";
+import Features from "./pages/Features";
+import Projects from "./pages/Projects";
+import Team from "./pages/Team";
+import Contact from "./pages/Contact";
 
 export default function App() {
   return (
