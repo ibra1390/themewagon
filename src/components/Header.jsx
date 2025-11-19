@@ -15,12 +15,12 @@ export default function Header() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="m19 9-7 7-7-7"/>
             </svg>
           </Link>
-          <div className="flex items-center gap-1 hover:text-gray-900 transition cursor-pointer">
+          <Link to="/services" className="flex items-center gap-1 hover:text-gray-900 transition cursor-pointer">
             <span>Service</span>
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="m19 9-7 7-7-7"/>
             </svg>
-          </div>
+          </Link>
           <div className="flex items-center gap-1 hover:text-gray-900 transition cursor-pointer">
             <span>Works</span>
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
